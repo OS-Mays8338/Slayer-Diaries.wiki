@@ -1,1 +1,1 @@
-Welcome to the Slayer-Diaries wiki!
+Welcome to the Slayer Diaries very own Wiki!
