@@ -1,0 +1,45 @@
+= 🧟‍♂️ Aberrant Spectres =
+
+[https://oldschool.runescape.wiki/w/Aberrant_spectre View on OSRS Wiki]
+
+''Type: Standard — Weight: 6''
+
+<center><img src="https://oldschool.runescape.wiki/images/thumb/b/bb/Aberrant_spectre.png/120px-Aberrant_spectre.png" alt="Aberrant Spectre" /></center>
+
+----
+
+== 🧙 Assigned By ==
+
+<img src="https://oldschool.runescape.wiki/images/thumb/5/57/Vannaka_chathead.png/50px-Vannaka_chathead.png" width="50" /> <img src="https://oldschool.runescape.wiki/images/thumb/f/f1/Chaeldar_chathead.png/50px-Chaeldar_chathead.png" width="50" /> <img src="https://oldschool.runescape.wiki/images/thumb/7/7b/Konar_quo_Maten_chathead.png/50px-Konar_quo_Maten_chathead.png" width="50" /> <img src="https://oldschool.runescape.wiki/images/thumb/f/f2/Nieve_chathead.png/50px-Nieve_chathead.png" width="50" /> <img src="https://oldschool.runescape.wiki/images/thumb/b/bf/Duradel_chathead.png/50px-Duradel_chathead.png" width="50" />
+
+----
+
+== 📌 Location & Gear ==
+
+* [[Slayer Tower]]
+* [[Catacombs of Kourend]]
+* Requires [[Nose peg]] or [[Slayer helmet]]
+* Suggested gear: [[Prayer armour]] or [[Magic armour]]
+
+----
+
+== 💎 Drops & Variants ==
+
+* [[Herblore]] herbs, [[Rune equipment]], [[Lava battlestaff]], [[Clue scroll (Hard)]]
+* '''Variants:'''
+** [[Deviant spectre]]
+** [[Abhorrent spectre]]
+** [[Repugnant spectre]]
+
+----
+
+== Ironman Recommendation ==
+
+'''✅ DO''' – Excellent for herbs, dark totem pieces, and passive clue scrolls
+
+----
+
+== 📖 Summary ==
+
+Aberrant Spectres require 60 Slayer and must be fought with a nose peg or Slayer helmet. They attack with Magic, so using Protect from Magic or high Magic defence gear is strongly advised. The Catacombs offer Prayer restoration and dark totem shard drops, making them the preferred location. Superior versions provide better loot and Slayer XP.
+
