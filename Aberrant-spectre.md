@@ -1,8 +1,9 @@
-Type: Standard
+Type: Standard  
+Weight: 6
 
 ![Aberrant Spectre](https://oldschool.runescape.wiki/images/thumb/b/bb/Aberrant_spectre.png/120px-Aberrant_spectre.png)
 
-Weight: 6
+
 
 ----
 
