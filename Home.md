@@ -5,11 +5,12 @@ Welcome to the Slayer Diaries project! Use the links below to browse Slayer mons
 
 ---
 
-## ☠️ Spectres
-- [[Spectres - Aberrant Spectre]]
-- [[Spectres - Deviant Spectre]]
-- [[Spectres - Abhorrent Spectre]]
-- [[Spectres - Repugnant Spectre]]
+### ☠️ Spectres
+> - [[Spectres - Aberrant Spectre]]
+> - [[Spectres - Deviant Spectre]]
+> - [[Spectres - Abhorrent Spectre]]
+> - [[Spectres - Repugnant Spectre]]
+
 
 > *(Each entry links to a full write-up on the respective monster.)*
 
