@@ -1,8 +1,8 @@
 __NOTOC__
 
-[https://oldschool.runescape.wiki/w/Aberrant_spectre View on OSRS Wiki]  
+''Type: Standard''
 
-''Type: Standard — Weight: 6''
+''Weight: 6''
 
 
 <center><img src="https://oldschool.runescape.wiki/images/thumb/b/bb/Aberrant_spectre.png/120px-Aberrant_spectre.png" alt="Aberrant Spectre" /></center>
@@ -44,3 +44,4 @@ __NOTOC__
 
 Aberrant Spectres require 60 Slayer and must be fought with a nose peg or Slayer helmet. They attack with Magic, so using Protect from Magic or high Magic defence gear is strongly advised. The Catacombs offer Prayer restoration and dark totem shard drops, making them the preferred location. Superior versions provide better loot and Slayer XP.
 
+[https://oldschool.runescape.wiki/w/Aberrant_spectre View on OSRS Wiki]  
