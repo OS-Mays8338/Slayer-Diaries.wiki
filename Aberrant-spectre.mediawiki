@@ -1,8 +1,8 @@
 __NOTOC__
 
-''Type: Standard''
-
 ''Weight: 6''
+
+''Type: Standard''
 
 
 <center><img src="https://oldschool.runescape.wiki/images/thumb/b/bb/Aberrant_spectre.png/120px-Aberrant_spectre.png" alt="Aberrant Spectre" /></center>
